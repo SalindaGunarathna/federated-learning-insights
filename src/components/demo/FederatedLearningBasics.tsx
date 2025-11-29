@@ -182,7 +182,7 @@ const FederatedLearningBasics = () => {
                   }`} />
                   <p className="font-semibold text-lg">Central Server</p>
                   {currentPhase === 3 && (
-                    <p className="text-sm text-muted-foreground mt-2">Combining patterns...</p>
+                    <p className="text-sm text-muted-foreground mt-2">Models Aggregation...</p>
                   )}
                   {currentPhase === 4 && (
                     <p className="text-sm text-muted-foreground mt-2">Sending improved model...</p>
